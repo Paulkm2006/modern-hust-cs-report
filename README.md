@@ -75,7 +75,7 @@ typst init @preview/modern-hust-cs-report my-report
 )
 
 // 插入图片
-// #fig("./HUSTBlack.png", caption: "示例图片")
+// #fig(image("../HUSTBlack.png"), caption: "示例图片")
 
 #pagebreak()
 
